@@ -1,0 +1,6 @@
+{
+  "name": "Optimization of Power Flow",
+  "description": "A smart application to optimize power flow in electrical grids using AI. It provides real-time forecasting, optimization, monitoring, and simulation capabilities to improve grid efficiency and stability.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
